@@ -1,0 +1,165 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(
+        135deg,
+        #ffecd2 0%,
+        #fcb69f 100%
+    );
+}
+
+.cont{
+    width:420px;
+    padding:2rem;
+    border-radius:24px;
+
+    background:rgba(255,255,255,0.35);
+    backdrop-filter:blur(18px);
+
+    box-shadow:
+        0 8px 32px rgba(0,0,0,0.12);
+
+    border:1px solid rgba(255,255,255,0.3);
+}
+
+#head{
+    text-align:center;
+    font-size:2rem;
+    margin-bottom:2rem;
+    color:#222;
+}
+
+#amt{
+    margin-bottom:2rem;
+}
+
+#amt label{
+    display:block;
+    font-size:1rem;
+    margin-bottom:0.5rem;
+    font-weight:500;
+}
+
+#val{
+    width:100%;
+    height:55px;
+
+    border:none;
+    outline:none;
+
+    padding:0 1rem;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,0.8);
+
+    font-size:1rem;
+
+    box-shadow:
+        inset 0 2px 8px rgba(0,0,0,0.08);
+}
+.dropdown{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:85px;
+    margin:2rem 0;
+}
+
+.select-container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:0.75rem;
+}
+
+.select-container img{
+    width:55px;
+    height:55px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    box-shadow:
+        0 4px 12px rgba(0,0,0,0.15);
+}
+
+select{
+    border:none;
+    outline:none;
+
+    background:white;
+
+    padding:0.5rem 1rem;
+
+    border-radius:12px;
+
+    font-size:1rem;
+
+    cursor:pointer;
+
+    box-shadow:
+        0 4px 10px rgba(0,0,0,0.08);
+}
+
+.fa-arrow-right-arrow-left{
+    font-size:1.8rem;
+    color:#7b2cbf;
+    margin-top:1rem;
+}
+
+.msg{
+    text-align:center;
+
+    margin:2rem 0;
+
+    font-size:1.15rem;
+    font-weight:600;
+
+    color:#333;
+}
+
+#exchange{
+    width:100%;
+    height:55px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:linear-gradient(
+        135deg,
+        #8e2de2,
+        #4a00e0
+    );
+
+    color:white;
+
+    font-size:1rem;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+#exchange:hover{
+    transform:translateY(-3px);
+
+    box-shadow:
+        0 10px 20px rgba(74,0,224,0.3);
+}
+
+#exchange:active{
+    transform:scale(0.98);
+}
