@@ -67,7 +67,6 @@ btn.addEventListener("click", async (evt) => {
 
     let response = await fetch(url);
   let data = await response.json();
-  console.log(response);
 
 let rate = data[from][to];
 
