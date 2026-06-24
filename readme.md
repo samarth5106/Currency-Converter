@@ -19,3 +19,7 @@ A simple currency converter built using HTML, CSS and JavaScript.
 - Fetch API
 - Async/Await
 - Event Listeners
+
+## Live Demo
+
+https://currency-converter-drab-eight.vercel.app
